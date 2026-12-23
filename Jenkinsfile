@@ -17,6 +17,9 @@ pipeline {
     stages {
         stage('Prepare .NET SDK') {
             steps {
+                dir('artifacts') {
+                    deleteDir()
+                }
                 sh '''
                     set -eu
                     if [ ! -x "$DOTNET_ROOT/dotnet" ]; then
