@@ -1,0 +1,16 @@
+**/bin/
+**/obj/
+.vs/
+*.csproj.user
+**/TestResults/
+packages/
+.env
+.env.*
+!.env.example
+.aws/
+*.pfx
+*.p12
+*.pem
+*.key
+API/appsettings.Development.json
+API/appsettings.Production.json

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="API/SaasStorage.API.csproj" />
+  <Project Path="Application/SaasStorage.Application.csproj" />
+  <Project Path="Domain/SaasStorage.Domain.csproj" />
+  <Project Path="Infrastructure/SaasStorage.Infrastructure.csproj" />
+  <Project Path="SaasStorage.UnitTest/SaasStorage.UnitTest.csproj" Id="2da5858e-07f8-415f-ac8d-d986ae3d588d" />
+</Solution>
