@@ -10,7 +10,10 @@ builder.Services.AddInfrastructure(builder.Configuration);
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 builder.Services.AddHealthChecks().AddCheck<DatabaseHealthCheck>("database");
-builder.AddGraphQL().AddQueryType<graphql>().AddMutationType<Mutation>();
+builder.AddGraphQL()
+    .AddQueryType<graphql>()
+    .AddMutationType<Mutation>()
+    .DisableIntrospection(!builder.Environment.IsDevelopment());
 
 var app = builder.Build();
 
