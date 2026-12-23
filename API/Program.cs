@@ -13,7 +13,7 @@ builder.Services.AddHealthChecks().AddCheck<DatabaseHealthCheck>("database");
 builder.AddGraphQL()
     .AddQueryType<graphql>()
     .AddMutationType<Mutation>()
-    .DisableIntrospection(!builder.Environment.IsDevelopment());
+    .DisableIntrospection(false);
 
 var app = builder.Build();
 
