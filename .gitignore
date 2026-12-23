@@ -14,3 +14,4 @@ packages/
 *.key
 API/appsettings.Development.json
 API/appsettings.Production.json
+.jenkins-local/
